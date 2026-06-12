@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>天宝学校学生优秀作品展示</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Microsoft YaHei', 'PingFang SC', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        header {
+            text-align: center;
+            color: white;
+            margin-bottom: 60px;
+        }
+
+        header h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+        }
+
+        header p {
+            font-size: 1.3rem;
+            opacity: 0.9;
+        }
+
+        .works-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+        }
+
+        .work-card {
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            cursor: pointer;
+        }
+
+        .work-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+        }
+
+        .work-card-header {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+
+        .work-card:nth-child(7n+2) .work-card-header {
+            background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+        }
+
+        .work-card:nth-child(7n+3) .work-card-header {
+            background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);
+        }
+
+        .work-card:nth-child(7n+4) .work-card-header {
+            background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);
+        }
+
+        .work-card:nth-child(7n+5) .work-card-header {
+            background: linear-gradient(135deg, #a18cd1 0%, #fbc2eb 100%);
+        }
+
+        .work-card:nth-child(7n+6) .work-card-header {
+            background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);
+        }
+
+        .work-card:nth-child(7n) .work-card-header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+
+        .work-icon {
+            font-size: 4rem;
+            margin-bottom: 15px;
+        }
+
+        .work-card-body {
+            padding: 30px;
+        }
+
+        .work-title {
+            font-size: 1.4rem;
+            color: #333;
+            margin-bottom: 10px;
+            font-weight: bold;
+        }
+
+        .work-author {
+            color: #666;
+            font-size: 1rem;
+            margin-bottom: 20px;
+        }
+
+        .work-links {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .work-link {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 12px 24px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+        }
+
+        .work-link:hover {
+            transform: scale(1.05);
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+        }
+
+        .work-link.secondary {
+            background: #f0f0f0;
+            color: #666;
+        }
+
+        footer {
+            text-align: center;
+            color: white;
+            margin-top: 60px;
+            opacity: 0.8;
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2rem;
+            }
+
+            .works-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎓 天宝学校学生优秀作品展示</h1>
+            <p>漳州市天宝学校 小韩老师</p>
+        </header>
+
+        <div class="works-grid">
+            <div class="work-card" onclick="window.open('24级3班 卢文杰/初中数学小闯关.html', '_blank')">
+                <div class="work-card-header">
+                    <div class="work-icon">🔢</div>
+                </div>
+                <div class="work-card-body">
+                    <h2 class="work-title">初中数学小闯关</h2>
+                    <p class="work-author">作者：卢文杰 (24级3班)</p>
+                    <div class="work-links">
+                        <a href="24级3班 卢文杰/初中数学小闯关.html" class="work-link" target="_blank">🚀 查看作品</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="work-card" onclick="window.open('24级3班 卢文杰/八年级英语单词记忆工具.html', '_blank')">
+                <div class="work-card-header">
+                    <div class="work-icon">📚</div>
+                </div>
+                <div class="work-card-body">
+                    <h2 class="work-title">八年级英语单词记忆工具</h2>
+                    <p class="work-author">作者：卢文杰 (24级3班)</p>
+                    <div class="work-links">
+                        <a href="24级3班 卢文杰/八年级英语单词记忆工具.html" class="work-link" target="_blank">🚀 查看作品</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="work-card" onclick="window.open('24级3班 卢文杰/凸透镜成像规律.html', '_blank')">
+                <div class="work-card-header">
+                    <div class="work-icon">🔍</div>
+                </div>
+                <div class="work-card-body">
+                    <h2 class="work-title">凸透镜成像规律</h2>
+                    <p class="work-author">作者：卢文杰 (24级3班)</p>
+                    <div class="work-links">
+                        <a href="24级3班 卢文杰/凸透镜成像规律.html" class="work-link" target="_blank">🚀 查看作品</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="work-card" onclick="window.open('24级3班 卢文杰/初中语文古诗背诵助手.html', '_blank')">
+                <div class="work-card-header">
+                    <div class="work-icon">📖</div>
+                </div>
+                <div class="work-card-body">
+                    <h2 class="work-title">初中语文古诗背诵助手</h2>
+                    <p class="work-author">作者：卢文杰 (24级3班)</p>
+                    <div class="work-links">
+                        <a href="24级3班 卢文杰/初中语文古诗背诵助手.html" class="work-link" target="_blank">🚀 查看作品</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="work-card" onclick="window.open('2024级学生/汉诺塔游戏.html', '_blank')">
+                <div class="work-card-header">
+                    <div class="work-icon">🏰</div>
+                </div>
+                <div class="work-card-body">
+                    <h2 class="work-title">汉诺塔游戏</h2>
+                    <p class="work-author">作者：2024级学生</p>
+                    <div class="work-links">
+                        <a href="2024级学生/汉诺塔游戏.html" class="work-link" target="_blank">🚀 查看作品</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="work-card" onclick="window.open('24级3班 韩莉/信息技术 · 智趣闯关.html', '_blank')">
+                <div class="work-card-header">
+                    <div class="work-icon">🎯</div>
+                </div>
+                <div class="work-card-body">
+                    <h2 class="work-title">信息技术 · 智趣闯关</h2>
+                    <p class="work-author">作者：韩莉 (24级3班)</p>
+                    <div class="work-links">
+                        <a href="24级3班 韩莉/信息技术 · 智趣闯关.html" class="work-link" target="_blank">🚀 查看作品</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="work-card" onclick="window.open('24级4班 戴巧雯/编程赋能学习生活.html', '_blank')">
+                <div class="work-card-header">
+                    <div class="work-icon">💻</div>
+                </div>
+                <div class="work-card-body">
+                    <h2 class="work-title">编程赋能学习生活</h2>
+                    <p class="work-author">作者：戴巧雯 (24级4班)</p>
+                    <div class="work-links">
+                        <a href="24级4班 戴巧雯/编程赋能学习生活.html" class="work-link" target="_blank">🚀 查看作品</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="work-card" onclick="window.open('24级4班 戴巧雯/漳州非物质文化遗产.html', '_blank')">
+                <div class="work-card-header">
+                    <div class="work-icon">🏮</div>
+                </div>
+                <div class="work-card-body">
+                    <h2 class="work-title">漳州非物质文化遗产</h2>
+                    <p class="work-author">作者：戴巧雯 (24级4班)</p>
+                    <div class="work-links">
+                        <a href="24级4班 戴巧雯/漳州非物质文化遗产.html" class="work-link" target="_blank">🚀 查看作品</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="work-card" onclick="window.open('24级4班 韩浩轩/番茄钟.html', '_blank')">
+                <div class="work-card-header">
+                    <div class="work-icon">⏰</div>
+                </div>
+                <div class="work-card-body">
+                    <h2 class="work-title">番茄钟</h2>
+                    <p class="work-author">作者：韩浩轩 (24级4班)</p>
+                    <div class="work-links">
+                        <a href="24级4班 韩浩轩/番茄钟.html" class="work-link" target="_blank">🚀 查看作品</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="work-card" onclick="window.open('24级4班 韩灵子/（韩灵子）浮力互动模拟实验室.html', '_blank')">
+                <div class="work-card-header">
+                    <div class="work-icon">💧</div>
+                </div>
+                <div class="work-card-body">
+                    <h2 class="work-title">浮力互动模拟实验室</h2>
+                    <p class="work-author">作者：韩灵子 (24级4班)</p>
+                    <div class="work-links">
+                        <a href="24级4班 韩灵子/（韩灵子）浮力互动模拟实验室.html" class="work-link" target="_blank">🚀 查看作品</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="work-card" onclick="window.open('24级4班 韩钰彤/八年级下册数学闯关大挑战.HTML', '_blank')">
+                <div class="work-card-header">
+                    <div class="work-icon">📐</div>
+                </div>
+                <div class="work-card-body">
+                    <h2 class="work-title">八年级下册数学闯关大挑战</h2>
+                    <p class="work-author">作者：韩钰彤 (24级4班)</p>
+                    <div class="work-links">
+                        <a href="24级4班 韩钰彤/八年级下册数学闯关大挑战.HTML" class="work-link" target="_blank">🚀 查看作品</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="work-card" onclick="window.open('24级4班 韩雨辰/光学反射折射交互式模拟实验.html', '_blank')">
+                <div class="work-card-header">
+                    <div class="work-icon">✨</div>
+                </div>
+                <div class="work-card-body">
+                    <h2 class="work-title">光学反射折射交互式模拟实验</h2>
+                    <p class="work-author">作者：韩雨辰 (24级4班)</p>
+                    <div class="work-links">
+                        <a href="24级4班 韩雨辰/光学反射折射交互式模拟实验.html" class="work-link" target="_blank">🚀 查看作品</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="work-card" onclick="window.open('24级4班 韩雨辰/历史大事年表对对碰.html', '_blank')">
+                <div class="work-card-header">
+                    <div class="work-icon">📅</div>
+                </div>
+                <div class="work-card-body">
+                    <h2 class="work-title">历史大事年表对对碰</h2>
+                    <p class="work-author">作者：韩雨辰 (24级4班)</p>
+                    <div class="work-links">
+                        <a href="24级4班 韩雨辰/历史大事年表对对碰.html" class="work-link" target="_blank">🚀 查看作品</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="work-card" onclick="window.open('24级4班 韩馨怡/English Fun Games.html', '_blank')">
+                <div class="work-card-header">
+                    <div class="work-icon">🎮</div>
+                </div>
+                <div class="work-card-body">
+                    <h2 class="work-title">English Fun Games</h2>
+                    <p class="work-author">作者：韩馨怡 (24级4班)</p>
+                    <div class="work-links">
+                        <a href="24级4班 韩馨怡/English Fun Games.html" class="work-link" target="_blank">🚀 查看作品</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="work-card" onclick="window.open('2024级学生/初中数学公式速查工具.html', '_blank')">
+                <div class="work-card-header">
+                    <div class="work-icon">📝</div>
+                </div>
+                <div class="work-card-body">
+                    <h2 class="work-title">初中数学公式速查工具</h2>
+                    <p class="work-author">作者：2024级学生</p>
+                    <div class="work-links">
+                        <a href="2024级学生/初中数学公式速查工具.html" class="work-link" target="_blank">🚀 查看作品</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="work-card" onclick="window.open('2024级学生/单词闯关游戏.html', '_blank')">
+                <div class="work-card-header">
+                    <div class="work-icon">🔤</div>
+                </div>
+                <div class="work-card-body">
+                    <h2 class="work-title">单词闯关游戏</h2>
+                    <p class="work-author">作者：2024级学生</p>
+                    <div class="work-links">
+                        <a href="2024级学生/单词闯关游戏.html" class="work-link" target="_blank">🚀 查看作品</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="work-card" onclick="window.open('2024级学生/猫和老鼠.html', '_blank')">
+                <div class="work-card-header">
+                    <div class="work-icon">🐱</div>
+                </div>
+                <div class="work-card-body">
+                    <h2 class="work-title">猫和老鼠</h2>
+                    <p class="work-author">作者：2024级学生</p>
+                    <div class="work-links">
+                        <a href="2024级学生/猫和老鼠.html" class="work-link" target="_blank">🚀 查看作品</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="work-card" onclick="window.open('2024级学生/生物分类小挑战.html', '_blank')">
+                <div class="work-card-header">
+                    <div class="work-icon">🌿</div>
+                </div>
+                <div class="work-card-body">
+                    <h2 class="work-title">生物分类小挑战</h2>
+                    <p class="work-author">作者：2024级学生</p>
+                    <div class="work-links">
+                        <a href="2024级学生/生物分类小挑战.html" class="work-link" target="_blank">🚀 查看作品</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="work-card" onclick="window.open('2024级学生/电路实验模拟器.html', '_blank')">
+                <div class="work-card-header">
+                    <div class="work-icon">⚡</div>
+                </div>
+                <div class="work-card-body">
+                    <h2 class="work-title">电路实验模拟器</h2>
+                    <p class="work-author">作者：2024级学生</p>
+                    <div class="work-links">
+                        <a href="2024级学生/电路实验模拟器.html" class="work-link" target="_blank">🚀 查看作品</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="work-card" onclick="window.open('Scrath作品/index.html', '_blank')">
+                <div class="work-card-header">
+                    <div class="work-icon">🧩</div>
+                </div>
+                <div class="work-card-body">
+                    <h2 class="work-title">Scratch作品</h2>
+                    <p class="work-author">作者：2024级学生</p>
+                    <div class="work-links">
+                        <a href="Scrath作品/index.html" class="work-link" target="_blank">🚀 查看作品</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="work-card" onclick="window.open('物联网项目/index.html', '_blank')">
+                <div class="work-card-header">
+                    <div class="work-icon">🌐</div>
+                </div>
+                <div class="work-card-body">
+                    <h2 class="work-title">物联网项目</h2>
+                    <p class="work-author">作者：2024级学生</p>
+                    <div class="work-links">
+                        <a href="物联网项目/index.html" class="work-link" target="_blank">🚀 查看作品</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <p>© 2026 天宝学校 版权所有</p>
+        </footer>
+    </div>
+</body>
+</html>
